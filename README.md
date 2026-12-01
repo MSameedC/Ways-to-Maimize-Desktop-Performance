@@ -1,21 +1,20 @@
 # Ways to Maximize Desktop Performance
 The ultimate gamer's guide to fixing PC lag, debloating Windows, improving latency & boosting FPS through deep system tuning.
 
-## WARNING! 
-### Disclaimer & Liability
+> [!WARNING]
 > By proceeding with this guide, you accept full responsibility for your hardware, data, and system stability. I have structured this guide to isolate risks so you know exactly what you are changing.
-> 
-> Risk Breakdown by Category:
-> 
+>
+> **Risk Breakdown by Category:**
+>
 > - **Basic & Advanced Optimizations (Windows):** Completely safe. These steps utilize tested software and standard OS settings. They will not cause data loss, hardware damage, or OS corruption.
 > - **Extreme Optimizations (Deep OS):** Installing custom, stripped-down operating systems (ReviOS / AtlasOS), and tuning GPU clocks via MSI Afterburner carry inherent risks. While generally safe if instructions are followed precisely, incorrect values can lead to system instability, thermal throttling, crashes, or the need for a clean Windows reinstall.
 > - **Bios Setting:** It is strongly recommended that you follow a YouTube guide and research your specific motherboard and CPU before changing values. Otherwise, you can cause boot loops, overheating, or hardware instability.
 > - **Linux Optimizations:** Completely safe. The Linux section relies strictly on standard Steam launch options and basic terminal commands. No deep kernel-level modifications are required.
 >
-> Safety Measures:
+> **Safety Measures:**
 > - Do your own research on your own components like idle/use temps, CPU PL1 & PL2, Overclocking limits based on the options when working on BIOS.
-> - Use HWMonitor to keep a check on voltage/wattage of components
-> - Use TaskManager or HWMonitor to keep track of your thermals
+> - Use HWMonitor to keep a check on voltage/wattage of components.
+> - Use Task Manager or HWMonitor to keep track of your thermals.
 
 ## Tested Hardware
 The hardware mentioned here are my own that were owned at some point.
@@ -32,10 +31,10 @@ The hardware mentioned here are my own that were owned at some point.
 - Lenovo Thinkpad E595 | Ryzen 7 3700U (integrated)
 - Lenovo Thinkbook 15 G4 ABA | Ryzen 7 5825U (integrated)
 
-## Table of Contents
-1. [Windows Optimizations](./Windows.md)
-2. [Linux Optimizations](./Linux.md)
-3. [BIOS Tweaks & Overclocking](./Bios.md)
-
 # Introduction
 I have personally researched and tested all of the optimization techniques on multiple devices belonging to me, my friends and family members have optimized their hardware according to their needs. Most noticeable performance gains are on older outed hardware. It is recommended you learn about these changes first and then perform those changes, regardless of their difficulty.
+
+# Guide
+1. [Windows Optimizations](./Windows.md)
+2. [Linux Optimizations](./Linux.md)
+3. [BIOS Setting & Overclocking](./Bios.md)
