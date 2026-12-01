@@ -1,4 +1,4 @@
-# How to get the most performance out of your PC Guide
+# Ways to Maximize Desktop Performance
 The ultimate gamer's guide to fixing PC lag, debloating Windows, improving latency & boosting FPS through deep system tuning.
 
 ## WARNING! 
